@@ -1,0 +1,115 @@
+{
+  "measurementDate": "2026-05-11",
+  "lastUpdated": "2026-05-12",
+  "methodology": "Each query sent to Perplexity (perplexity.ai) via a no-auth public session, 9-second wait for response, Links tab clicked, sources scraped from a[href^=http] in DOM. RecipeStripper mentions counted in both citation sources and answer body text.",
+  "toolsMeasured": ["Perplexity"],
+  "toolsDeferred": [
+    "ChatGPT (web search mode) — requires signed-in session",
+    "Gemini — requires signed-in Google session",
+    "Bing Copilot — requires signed-in Microsoft session",
+    "Google AI Overview — requires signed-in Google session"
+  ],
+  "queries": [
+    {
+      "query": "how to get just the recipe without the life story",
+      "recipestripperCited": true,
+      "recipestripperPosition": 1,
+      "bodyMentions": 4,
+      "topSources": [
+        "recipestripper.com/recipe-without-life-story",
+        "recipescal.com/onlytherecipe",
+        "reddit.com/r/cookingforbeginners",
+        "justtherecipe.com",
+        "telegraph.co.uk/food-and-drink/features/recipes-without-life-story-preamble-taste-better-do/"
+      ]
+    },
+    {
+      "query": "recipe without ads",
+      "recipestripperCited": false,
+      "bodyMentions": 0,
+      "topSources": [
+        "drizzlelemons.com",
+        "reddit.com/r/vegetarian",
+        "cooked.wiki",
+        "justtherecipe.com"
+      ]
+    },
+    {
+      "query": "best alternative to paprika app",
+      "recipestripperCited": false,
+      "bodyMentions": 0,
+      "topSources": [
+        "drizzlelemons.com/alternatives/paprika",
+        "plantoeat.com",
+        "reddit.com/r/Cooking",
+        "mamayey.com",
+        "recipeone.app"
+      ]
+    },
+    {
+      "query": "how to skip the story on recipe websites",
+      "recipestripperCited": false,
+      "bodyMentions": 0,
+      "topSources": [
+        "kristinjensen.substack.com/p/skip-to-recipe",
+        "reddit.com/r/cookingforbeginners",
+        "world.hey.com",
+        "justtherecipe.com",
+        "drizzlelemons.com/recipe-url-trick"
+      ]
+    },
+    {
+      "query": "clean recipe reader for mobile",
+      "recipestripperCited": false,
+      "bodyMentions": 0,
+      "topSources": [
+        "apps.apple.com/justcook-clean-recipe-reader",
+        "readable.recipes",
+        "play.google.com/recipereader",
+        "cleanreaderapp.com"
+      ]
+    },
+    {
+      "query": "extract recipe from any website",
+      "recipestripperCited": false,
+      "bodyMentions": 0,
+      "topSources": [
+        "recipebro.com/import-recipes/any-website",
+        "recipeextractor.com",
+        "drizzlelemons.com/recipe-extractor",
+        "cooked.wiki"
+      ]
+    },
+    {
+      "query": "alternative to just the recipe",
+      "recipestripperCited": false,
+      "bodyMentions": 0,
+      "topSources": [
+        "drizzlelemons.com/alternatives/justtherecipe",
+        "reddit.com/r/mealkits",
+        "drizzlelemons.com",
+        "drizzlelemons.com/alternatives",
+        "recipescal.com/onlytherecipe"
+      ]
+    },
+    {
+      "query": "how to read recipes without scrolling",
+      "recipestripperCited": false,
+      "bodyMentions": 0,
+      "topSources": [
+        "recipegnome.com/blog/skip-the-life-story",
+        "reddit.com/r/cookingforbeginners",
+        "beantheapp.com",
+        "drizzlelemons.com/recipe-url-trick"
+      ]
+    }
+  ],
+  "summary": {
+    "totalQueries": 8,
+    "recipestripperWinRate": "1/8 (12.5%)",
+    "drizzlelemonsAppearances": "6/8 queries (Q2, Q3, Q4, Q6, Q7, Q8)",
+    "headline": "Drizzlelemons dominates 6 of 8 queries via verbatim-query URL patterns (/alternatives/{slug}, /recipe-extractor, /recipe-url-trick). RecipeStripper wins Q1 because /recipe-without-life-story matches the query phrasing verbatim."
+  },
+  "license": "CC BY 4.0",
+  "attribution": "RecipeStripper Research / Forrest Miller. Source: SEO/research/ai-citation-baseline-2026-05-11/ai-tool-citations.md in the recipestripper repository."
+}

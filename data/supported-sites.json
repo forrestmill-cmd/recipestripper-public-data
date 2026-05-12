@@ -1,0 +1,1332 @@
+[
+  {
+    "slug": "allrecipes",
+    "name": "AllRecipes",
+    "domain": "allrecipes.com",
+    "description": "The world's largest recipe-sharing community, with millions of user-submitted recipes covering every cuisine and occasion. Known for crowd-sourced ratings, reviews, and tested home-cook classics.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipe/10813/best-chocolate-chip-cookies",
+    "monthlyVisitors": "60M+"
+  },
+  {
+    "slug": "food-network",
+    "name": "Food Network",
+    "domain": "foodnetwork.com",
+    "description": "The official recipe archive of Food Network TV, featuring thousands of recipes from celebrity chefs like Ina Garten, Bobby Flay, and Giada De Laurentiis. Covers everything from weeknight dinners to competition-style showstoppers.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/ina-garten/roast-chicken-recipe",
+    "monthlyVisitors": "30M+"
+  },
+  {
+    "slug": "epicurious",
+    "name": "Epicurious",
+    "domain": "epicurious.com",
+    "description": "Condé Nast's premium recipe destination, drawing from decades of Bon Appétit and Gourmet magazine archives. Skews toward sophisticated home cooking with well-tested, reliable recipes.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/food/views/chocolate-lava-cakes",
+    "monthlyVisitors": "15M+"
+  },
+  {
+    "slug": "bon-appetit",
+    "name": "Bon Appétit",
+    "domain": "bonappetit.com",
+    "description": "Condé Nast's flagship food magazine and recipe site, known for restaurant-quality recipes, deep-dive technique articles, and a devoted following among serious home cooks.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipe/best-banana-bread",
+    "monthlyVisitors": "10M+"
+  },
+  {
+    "slug": "tasty",
+    "name": "Tasty",
+    "domain": "tasty.co",
+    "description": "BuzzFeed's recipe brand, famous for viral overhead video recipes. Specializes in approachable weeknight meals, party food, and trend-driven dishes with step-by-step visual guidance.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipe/the-best-homemade-lasagna",
+    "monthlyVisitors": "20M+"
+  },
+  {
+    "slug": "delish",
+    "name": "Delish",
+    "domain": "delish.com",
+    "description": "Hearst's food-forward recipe site known for creative weeknight dinners, party appetizers, and indulgent desserts. Popular for its trendy, visually appealing recipe content aimed at home entertainers.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/cooking/recipe-ideas/recipes/a58453/best-beef-stew-recipe",
+    "monthlyVisitors": "15M+"
+  },
+  {
+    "slug": "simply-recipes",
+    "name": "Simply Recipes",
+    "domain": "simplyrecipes.com",
+    "description": "A trusted family-focused recipe site with thoroughly tested recipes emphasizing fresh, seasonal ingredients. Founded by Elise Bauer, now part of Dotdash Meredith, known for clear technique explanations.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/main_dishes/chicken_piccata",
+    "monthlyVisitors": "10M+"
+  },
+  {
+    "slug": "serious-eats",
+    "name": "Serious Eats",
+    "domain": "seriouseats.com",
+    "description": "The gold standard for food-science-backed recipes, founded by Ed Levine and home to J. Kenji López-Alt's legendary technique breakdowns. Every recipe explains the 'why' behind each step.",
+    "category": "major",
+    "isBlocked": true,
+    "blockedReason": "PerimeterX bot protection blocks automated extraction",
+    "exampleUrl": "/recipes/the-food-lab-perfect-pan-seared-steak",
+    "monthlyVisitors": "8M+"
+  },
+  {
+    "slug": "thekitchn",
+    "name": "The Kitchn",
+    "domain": "thekitchn.com",
+    "description": "Apartment Therapy's food vertical and a daily destination for practical home cooking advice, weeknight recipes, and kitchen how-tos. Known for approachable recipes with detailed technique guidance.",
+    "category": "major",
+    "isBlocked": true,
+    "blockedReason": "PerimeterX bot protection blocks automated extraction",
+    "exampleUrl": "/recipes/how-to-make-perfect-scrambled-eggs-cooking-lessons",
+    "monthlyVisitors": "8M+"
+  },
+  {
+    "slug": "nyt-cooking",
+    "name": "NYT Cooking",
+    "domain": "cooking.nytimes.com",
+    "description": "The New York Times' subscription recipe platform featuring professionally developed recipes from staff food editors and contributors like Melissa Clark. Rigorously tested and beautifully photographed.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/1016595-chocolate-chip-cookies",
+    "monthlyVisitors": "12M+"
+  },
+  {
+    "slug": "bbc-good-food",
+    "name": "BBC Good Food",
+    "domain": "bbcgoodfood.com",
+    "description": "The UK's most popular recipe website, offering triple-tested recipes from the BBC Good Food test kitchen. Covers everything from quick weeknight meals to holiday centerpieces with a distinctly British sensibility.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/chicken-tikka-masala",
+    "monthlyVisitors": "20M+"
+  },
+  {
+    "slug": "jamie-oliver",
+    "name": "Jamie Oliver",
+    "domain": "jamieoliver.com",
+    "description": "Celebrity chef Jamie Oliver's official recipe hub, known for accessible Italian-inspired cooking, 15-minute meals, and family-friendly recipes. Emphasizes fresh ingredients and simple techniques.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/pasta-recipes/penne-arrabbiata",
+    "monthlyVisitors": "5M+"
+  },
+  {
+    "slug": "pioneer-woman",
+    "name": "The Pioneer Woman",
+    "domain": "thepioneerwoman.com",
+    "description": "Ree Drummond's comfort-food empire featuring hearty, crowd-pleasing recipes built for feeding families and ranch hands. Known for rich, indulgent dishes, baked goods, and approachable cooking tutorials.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/food-cooking/recipes/a11650/perfect-pot-roast",
+    "monthlyVisitors": "8M+"
+  },
+  {
+    "slug": "taste-of-home",
+    "name": "Taste of Home",
+    "domain": "tasteofhome.com",
+    "description": "A beloved American home-cooking institution built on reader-submitted recipes for generations. Specializes in casseroles, potluck favorites, holiday baking, and comforting Midwestern classics.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/best-ever-beef-stew",
+    "monthlyVisitors": "15M+"
+  },
+  {
+    "slug": "sallys-baking-addiction",
+    "name": "Sally's Baking Addiction",
+    "domain": "sallysbakingaddiction.com",
+    "description": "Sally McKenney's definitive baking blog with obsessively tested recipes for cookies, cakes, breads, and pastries. Every recipe includes detailed troubleshooting tips and step-by-step photos.",
+    "category": "baking",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/soft-chewy-chocolate-chip-cookies",
+    "monthlyVisitors": "8M+"
+  },
+  {
+    "slug": "budget-bytes",
+    "name": "Budget Bytes",
+    "domain": "budgetbytes.com",
+    "description": "Beth Moncel's cost-conscious cooking blog that calculates the per-serving cost of every recipe. A go-to resource for college students and frugal families cooking delicious, filling meals on tight budgets.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/best-ever-beef-stew",
+    "monthlyVisitors": "5M+"
+  },
+  {
+    "slug": "damn-delicious",
+    "name": "Damn Delicious",
+    "domain": "damndelicious.net",
+    "description": "Chungah Rhee's food blog known for easy, fast weeknight dinners with bold flavors. Specializes in one-pan meals, 30-minute recipes, and Asian-American fusion that's consistently rated highest by home cooks.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/2019/01/slow-cooker-pot-roast",
+    "monthlyVisitors": "5M+"
+  },
+  {
+    "slug": "pinch-of-yum",
+    "name": "Pinch of Yum",
+    "domain": "pinchofyum.com",
+    "description": "Lindsay Ostrom's bright, food-forward blog with vibrant photography and recipes spanning cozy weeknight soups to creative grain bowls. Known for flavor-forward vegetable dishes and accessible home cooking.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/creamy-roasted-tomato-basil-soup",
+    "monthlyVisitors": "4M+"
+  },
+  {
+    "slug": "half-baked-harvest",
+    "name": "Half Baked Harvest",
+    "domain": "halfbakedharvest.com",
+    "description": "Tieghan Gerard's visually stunning recipe blog known for creative, indulgent dishes that blend comfort food with gourmet ingredients. Famous for her cozy autumn recipes and holiday entertaining spreads.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/cheesy-garlic-crescent-rolls",
+    "monthlyVisitors": "5M+"
+  },
+  {
+    "slug": "minimalist-baker",
+    "name": "Minimalist Baker",
+    "domain": "minimalistbaker.com",
+    "description": "Dana Shulman's plant-based recipe blog with a strict constraint: every recipe uses 10 ingredients or fewer, requires one bowl or one pot, or takes under 30 minutes. A favorite for vegans and busy weeknight cooks.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/1-bowl-vegan-banana-bread",
+    "monthlyVisitors": "4M+"
+  },
+  {
+    "slug": "smitten-kitchen",
+    "name": "Smitten Kitchen",
+    "domain": "smittenkitchen.com",
+    "description": "Deb Perelman's beloved New York City-based cooking blog, known for obsessively perfected recipes developed in a tiny apartment kitchen. Her intensely personal writing voice and restaurant-caliber results have earned a cult following.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/2020/04/banana-bread",
+    "monthlyVisitors": "3M+"
+  },
+  {
+    "slug": "cookie-and-kate",
+    "name": "Cookie and Kate",
+    "domain": "cookieandkate.com",
+    "description": "Kathryne Taylor's vegetarian cooking blog focused on wholesome, flavor-packed recipes using real, seasonal ingredients. A trusted source for meatless weeknight dinners, hearty grain salads, and vegetable-forward meals.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/cauliflower-tacos-recipe",
+    "monthlyVisitors": "3M+"
+  },
+  {
+    "slug": "love-and-lemons",
+    "name": "Love and Lemons",
+    "domain": "loveandlemons.com",
+    "description": "Jeanine Donofrio's vibrant vegetarian cookbook brand and blog celebrating seasonal produce with bright, citrus-forward flavors. Known for stunning food photography and recipes that make vegetables the star.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/roasted-vegetable-pasta",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "ambitious-kitchen",
+    "name": "Ambitious Kitchen",
+    "domain": "ambitiouskitchen.com",
+    "description": "Monique Volz's health-conscious food blog that balances nutritious eating with genuinely indulgent flavor. Known for macro-friendly baked goods, protein-packed breakfasts, and healthy takes on comfort food classics.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/best-healthy-banana-bread",
+    "monthlyVisitors": "3M+"
+  },
+  {
+    "slug": "oh-she-glows",
+    "name": "Oh She Glows",
+    "domain": "ohsheglows.com",
+    "description": "Angela Liddon's award-winning vegan recipe blog and the inspiration behind two bestselling plant-based cookbooks. Every recipe is entirely plant-based and tested for maximum flavor without compromise.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/glowing-spiced-lentil-soup",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "skinnytaste",
+    "name": "Skinnytaste",
+    "domain": "skinnytaste.com",
+    "description": "Gina Homolka's massive weight-watchers-friendly recipe blog with WW points displayed on every recipe. A go-to for lighter versions of comfort food classics that don't sacrifice satisfaction.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/slow-cooker-chicken-and-rice",
+    "monthlyVisitors": "5M+"
+  },
+  {
+    "slug": "once-upon-a-chef",
+    "name": "Once Upon a Chef",
+    "domain": "onceuponachef.com",
+    "description": "Former professional chef Jennifer Segal's home cooking blog where restaurant technique meets family-friendly practicality. Known for carefully calibrated recipes with unusually detailed technique guidance.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/lemon-herb-roast-chicken",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "dinner-at-the-zoo",
+    "name": "Dinner at the Zoo",
+    "domain": "dinneratthezoo.com",
+    "description": "Sara Welch's family dinner blog focused on quick, crowd-pleasing weeknight meals that appeal to picky eaters and busy parents alike. Specializes in casseroles, one-pan dinners, and make-ahead meal prep.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/chicken-casserole-recipe",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "cafe-delites",
+    "name": "Cafe Delites",
+    "domain": "cafedelites.com",
+    "description": "Karina's globally-inspired recipe blog known for saucy, restaurant-quality dishes made accessible for home cooks. Particularly well-regarded for butter chicken, garlic butter shrimp, and rich pasta sauces.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/butter-chicken",
+    "monthlyVisitors": "3M+"
+  },
+  {
+    "slug": "natashas-kitchen",
+    "name": "Natasha's Kitchen",
+    "domain": "natashaskitchen.com",
+    "description": "Natasha Kravchuk's warm, friendly cooking blog popular for easy, family-approved recipes with step-by-step photos. Known for Russian-inspired baked goods, crowd-pleasing salads, and reliable weeknight dinners.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/easy-chicken-parmesan-recipe",
+    "monthlyVisitors": "4M+"
+  },
+  {
+    "slug": "gimme-some-oven",
+    "name": "Gimme Some Oven",
+    "domain": "gimmesomeoven.com",
+    "description": "Ali Martin's Kansas City-based cooking blog featuring approachable recipes for everyday home cooking. Particularly beloved for sheet pan dinners, roasted vegetables, and cozy soups with clear, friendly instructions.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/perfect-homemade-pizza-dough-recipe",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "recipetineats",
+    "name": "RecipeTin Eats",
+    "domain": "recipetineats.com",
+    "description": "Nagi Maehashi's Australian food blog known for exhaustively tested recipes that genuinely work every time. A standout for its global recipe range, make-ahead tips, and unusually thorough cooking notes.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/beef-stew-recipe",
+    "monthlyVisitors": "5M+"
+  },
+  {
+    "slug": "two-peas-and-their-pod",
+    "name": "Two Peas and Their Pod",
+    "domain": "twopeasandtheirpod.com",
+    "description": "Maria Lichty's family cooking blog with a focus on simple, seasonal recipes and show-stopping baked goods. Known for cookie recipes, easy weeknight dinners, and approachable entertaining ideas.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/best-chocolate-chip-cookies",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "a-couple-cooks",
+    "name": "A Couple Cooks",
+    "domain": "acouplecooks.com",
+    "description": "Alex and Sonja Overhiser's blog covering vegetarian and pescatarian cooking with a sustainable, seasonal focus. Particularly strong for cocktail recipes, plant-based dinners, and weeknight Mediterranean dishes.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/best-vegetable-soup",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "the-mediterranean-dish",
+    "name": "The Mediterranean Dish",
+    "domain": "themediterraneandish.com",
+    "description": "Suzy Karadsheh's authoritative guide to authentic Mediterranean and Middle Eastern cooking. Focuses on bold spices, olive oil-rich dishes, and the pantry staples of Egyptian, Greek, and Levantine kitchens.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/greek-lemon-chicken-recipe",
+    "monthlyVisitors": "3M+"
+  },
+  {
+    "slug": "host-the-toast",
+    "name": "Host the Toast",
+    "domain": "hostthetoast.com",
+    "description": "Morgan Eisenberg's entertaining-focused food blog with bold, globally-inspired recipes designed to impress at dinner parties. Known for adventurous flavor combinations and creative cocktail pairings.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/crispy-carnitas-recipe"
+  },
+  {
+    "slug": "iowa-girl-eats",
+    "name": "Iowa Girl Eats",
+    "domain": "iowagirleats.com",
+    "description": "Kristin Porter's gluten-free comfort food blog developed after her celiac diagnosis. Known for Midwestern-inspired casseroles, soups, and slow cooker recipes that are naturally or easily made gluten-free.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/chicken-wild-rice-soup"
+  },
+  {
+    "slug": "well-plated",
+    "name": "Well Plated by Erin",
+    "domain": "wellplated.com",
+    "description": "Erin Clarke's healthy-ish recipe blog focused on smart ingredient swaps and lightened-up comfort food. Every recipe is designed to feel indulgent while using whole food ingredients and reasonable portion sizes.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/healthy-banana-bread",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "creme-de-la-crumb",
+    "name": "Creme De La Crumb",
+    "domain": "lecremedelacrumb.com",
+    "description": "Tiffany's popular food blog known for quick, family-friendly dinners and show-stopping sheet pan recipes. A reliable source for busy weeknight meals that look impressive but come together in 30 minutes.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/sheet-pan-chicken-and-veggies",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "the-woks-of-life",
+    "name": "The Woks of Life",
+    "domain": "thewoksoflife.com",
+    "description": "The Leung family's comprehensive guide to Chinese home cooking, covering Cantonese, Shanghainese, Sichuan, and Chinese-American restaurant classics. Unmatched for authentic techniques, ingredient sourcing guides, and family stories.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/general-tsos-chicken",
+    "monthlyVisitors": "3M+"
+  },
+  {
+    "slug": "spend-with-pennies",
+    "name": "Spend with Pennies",
+    "domain": "spendwithpennies.com",
+    "description": "Holly Nilsson's budget-friendly recipe blog focused on hearty, affordable comfort food for families. Particularly strong for slow cooker recipes, casseroles, and classics like meatloaf and pot roast.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/crock-pot-beef-stew",
+    "monthlyVisitors": "3M+"
+  },
+  {
+    "slug": "life-made-sweeter",
+    "name": "Life Made Sweeter",
+    "domain": "lifemadesweeter.com",
+    "description": "Kelly's recipe blog spanning Instant Pot meals, one-pan dinners, and gluten-free baking. Known for practical meal prep guides, freezer-friendly recipes, and reliable pressure cooker conversions.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/instant-pot-chicken-and-rice"
+  },
+  {
+    "slug": "cooking-classy",
+    "name": "Cooking Classy",
+    "domain": "cookingclassy.com",
+    "description": "Jaclyn's approachable recipe blog known for reliable, family-tested recipes across every category. Particularly beloved for cake and frosting recipes, skillet dinners, and Instant Pot conversions.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/the-best-chocolate-cake",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "the-girl-who-ate-everything",
+    "name": "The Girl Who Ate Everything",
+    "domain": "the-girl-who-ate-everything.com",
+    "description": "Christy Denney's party food and potluck-focused recipe blog with an emphasis on crowd-pleasing appetizers, dips, and desserts. The go-to source for game day food and easy entertaining recipes.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/buffalo-chicken-dip"
+  },
+  {
+    "slug": "downshiftology",
+    "name": "Downshiftology",
+    "domain": "downshiftology.com",
+    "description": "Lisa Bryan's gluten-free, paleo-friendly recipe blog with gorgeous photography and a focus on clean, whole-food cooking. Particularly popular for meal prep guides and simple Mediterranean-style dinners.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/tuna-salad-recipe",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "feel-good-foodie",
+    "name": "Feel Good Foodie",
+    "domain": "feelgoodfoodie.net",
+    "description": "Yumna Jawad's Middle Eastern-inspired healthy cooking blog featuring fresh Lebanese and Mediterranean flavors made accessible for American home cooks. Known for nutritious family dinners and beautiful mezze spreads.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/chicken-shawarma-recipe",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "modern-proper",
+    "name": "The Modern Proper",
+    "domain": "themodernproper.com",
+    "description": "Holly Erickson and Natalie Mortimer's photography-forward recipe blog focused on seasonal, produce-driven cooking for entertaining. Known for elegant weeknight dinners, stunning tablescapes, and family-style serving.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/chicken-marsala",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "the-spruce-eats",
+    "name": "The Spruce Eats",
+    "domain": "thespruceeats.com",
+    "description": "Dotdash Meredith's comprehensive culinary reference site featuring thousands of tested recipes, cooking technique guides, and product reviews. One of the largest recipe databases on the internet.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/perfect-roast-turkey-recipe-1327574",
+    "monthlyVisitors": "20M+"
+  },
+  {
+    "slug": "the-recipe-critic",
+    "name": "The Recipe Critic",
+    "domain": "therecipecritic.com",
+    "description": "Alyssa Rivers' family-focused recipe blog known for easy weeknight dinners, Instant Pot recipes, and crowd-pleasing slow cooker meals. Consistently reliable recipes with clear instructions aimed at beginner home cooks.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/creamy-tuscan-chicken",
+    "monthlyVisitors": "3M+"
+  },
+  {
+    "slug": "averie-cooks",
+    "name": "Averie Cooks",
+    "domain": "averiecooks.com",
+    "description": "Averie Sunshine's recipe blog known for quick, easy baked goods and no-fail brownies, bars, and cookies. A trusted source for simple desserts with a heavy focus on chocolate and peanut butter combinations.",
+    "category": "baking",
+    "isBlocked": false,
+    "exampleUrl": "/best-fudgy-homemade-brownies"
+  },
+  {
+    "slug": "barefeet-in-the-kitchen",
+    "name": "Barefeet in the Kitchen",
+    "domain": "barefeetinthekitchen.com",
+    "description": "Mary Younkin's recipe blog emphasizing simple, from-scratch cooking with real ingredients. Known for her detailed bread recipes, skillet dinners, and reliable guides for scratch-made sauces and condiments.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/dutch-oven-pot-roast"
+  },
+  {
+    "slug": "table-for-two",
+    "name": "Table for Two",
+    "domain": "tablefortwoblog.com",
+    "description": "Julie Chiou's blog dedicated to recipes scaled for two people, plus a side of travel and lifestyle content. A beloved resource for couples cooking at home who don't want a week of leftovers.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/chicken-marsala-for-two"
+  },
+  {
+    "slug": "how-sweet-eats",
+    "name": "How Sweet Eats",
+    "domain": "howsweeteats.com",
+    "description": "Jessica Merchant's creative and indulgent recipe blog known for inventive flavor combinations, brunch recipes, and the philosophy that food should be fun. Famous for loaded breakfast dishes and creative cocktails.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/crispy-smashed-potatoes",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "kevin-is-cooking",
+    "name": "Kevin is Cooking",
+    "domain": "keviniscooking.com",
+    "description": "Kevin Dundon's food blog with a focus on globally-inspired marinades, grilled meats, and Mexican-influenced dishes. Known for vibrant spice rubs, smoky grilled recipes, and weeknight dinners with international flair.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/best-carne-asada"
+  },
+  {
+    "slug": "show-me-the-yummy",
+    "name": "Show Me the Yummy",
+    "domain": "showmetheyummy.com",
+    "description": "Trevor and Jennifer's recipe blog known for approachable meal prep guides, party dips, and creamy pasta bakes. Particularly popular for their video recipe format and practical make-ahead family dinners.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/creamy-chicken-pasta"
+  },
+  {
+    "slug": "broma-bakery",
+    "name": "Broma Bakery",
+    "domain": "bromabakery.com",
+    "description": "Sarah Fennel's photography-focused baking blog with a sweet tooth for layer cakes, cookies, and frostings. Known for her lush bakery-style photography and precisely calibrated recipes for celebration-worthy desserts.",
+    "category": "baking",
+    "isBlocked": false,
+    "exampleUrl": "/best-chocolate-layer-cake",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "midwest-foodie",
+    "name": "Midwest Foodie",
+    "domain": "midwestfoodieblog.com",
+    "description": "Kylie Lato's recipe blog spotlighting hearty, accessible Midwestern comfort food with a focus on simple pantry ingredients. A go-to for straightforward casseroles, skillet meals, and classic Midwest potluck staples.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/cheesy-hamburger-soup"
+  },
+  {
+    "slug": "the-seasoned-mom",
+    "name": "The Seasoned Mom",
+    "domain": "theseasonedmom.com",
+    "description": "Blair Lonergan's family cooking blog specializing in easy slow cooker, make-ahead, and freezer-friendly meals. Known for practical recipes that feed a crowd with minimal active cooking time.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/slow-cooker-beef-stew",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "a-spicy-perspective",
+    "name": "A Spicy Perspective",
+    "domain": "aspicyperspective.com",
+    "description": "Sommer Collier's recipe blog with a focus on bold, spiced, and globally-influenced home cooking. Known for make-ahead holiday recipes, crowd-pleasing appetizers, and clever Instant Pot conversions.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/best-beef-chili-recipe",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "carlsbad-cravings",
+    "name": "Carlsbad Cravings",
+    "domain": "carlsbadcravings.com",
+    "description": "Jen Beverage's Southern California-inspired food blog known for deeply flavored marinades, restaurant-style Mexican food, and incredibly detailed recipe tutorials. Beloved for her slow cooker and sheet pan dinners.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/best-carne-asada-recipe",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "yummy-mummy-kitchen",
+    "name": "Yummy Mummy Kitchen",
+    "domain": "yummymummykitchen.com",
+    "description": "Marina Delio's recipe blog emphasizing fresh, seasonal, family-friendly cooking with Italian-American influences. Known for vibrant pasta dishes, fresh salads, and approachable baking for weeknight and weekend cooking.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/one-pot-pasta"
+  },
+  {
+    "slug": "little-spice-jar",
+    "name": "Little Spice Jar",
+    "domain": "littlespicejar.com",
+    "description": "Marzia's South Asian-inspired recipe blog that brings the flavors of her heritage into accessible American home cooking. Known for fragrant curries, bold marinades, and rich pasta dishes with South Asian spice influences.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/creamy-tuscan-garlic-salmon",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "inspired-taste",
+    "name": "Inspired Taste",
+    "domain": "inspiredtaste.net",
+    "description": "Adam and Joanne Gallagher's recipe site known for thoroughly tested, reliable recipes across every category. Exceptional for beginners, with detailed tutorials covering everything from knife skills to roasting techniques.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/how-to-make-perfect-french-toast",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "just-a-taste",
+    "name": "Just a Taste",
+    "domain": "justataste.com",
+    "description": "Kelly Senyei's recipe blog featuring a curated collection of quick, crowd-pleasing dishes with restaurant-quality results. Known for creative appetizers, lightened-up party food, and easy weeknight shortcuts.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/quick-easy-beef-tacos-recipe",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "the-endless-meal",
+    "name": "The Endless Meal",
+    "domain": "theendlessmeal.com",
+    "description": "Kristen Stevens' Canadian recipe blog known for protein-forward weeknight dinners, clean eating recipes, and globally-inspired one-pan meals. A trusted source for keto, paleo, and Whole30-adaptable dishes.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/best-beef-stew-recipe"
+  },
+  {
+    "slug": "jessica-gavin",
+    "name": "Jessica Gavin",
+    "domain": "jessicagavin.com",
+    "description": "Certified culinary scientist Jessica Gavin's recipe blog where food science meets home cooking. Every recipe includes detailed explanations of the chemistry and technique behind the dish, making complex cooking approachable.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/beef-stew",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "mels-kitchen-cafe",
+    "name": "Mel's Kitchen Cafe",
+    "domain": "melskitchencafe.com",
+    "description": "Mel's family-first recipe blog known for reliable, scratch-made recipes that consistently become household staples. Highly regarded for her bread recipes, cinnamon rolls, and no-fuss weeknight dinners.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/the-best-homemade-dinner-rolls",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "brown-eyed-baker",
+    "name": "Brown Eyed Baker",
+    "domain": "browneyedbaker.com",
+    "description": "Michelle's Pittsburgh-based baking blog with over 15 years of rigorously tested recipes for cookies, cakes, and yeasted breads. Known for thoughtful technique explanations and reliable, classic American baking.",
+    "category": "baking",
+    "isBlocked": false,
+    "exampleUrl": "/perfect-chocolate-chip-cookies",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "a-beautiful-plate",
+    "name": "A Beautiful Plate",
+    "domain": "abeautifulplate.com",
+    "description": "Laura Davidson's visually elegant recipe blog emphasizing seasonal, European-influenced cooking with a focus on French and Italian techniques. Known for beautiful plating, sophisticated flavor profiles, and reliable pastry recipes.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/slow-roasted-salmon-with-herb-butter"
+  },
+  {
+    "slug": "king-arthur-baking",
+    "name": "King Arthur Baking",
+    "domain": "kingarthurbaking.com",
+    "description": "The definitive online baking resource from America's oldest flour company, with an enormous library of tested recipes from their professional bakers. The gold standard for bread, pastry, and precision baking.",
+    "category": "baking",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/classic-sourdough-bread",
+    "monthlyVisitors": "8M+"
+  },
+  {
+    "slug": "maangchi",
+    "name": "Maangchi",
+    "domain": "maangchi.com",
+    "description": "Emily Kim's authoritative Korean cooking channel and recipe site, widely considered the best English-language resource for authentic Korean cuisine. Covers everything from kimchi and tteokbokki to regional specialties.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/recipe/dakgalbi",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "just-one-cookbook",
+    "name": "Just One Cookbook",
+    "domain": "justonecookbook.com",
+    "description": "Namiko Chen's essential guide to authentic Japanese home cooking, covering washoku classics, ramen, sushi, and regional Japanese dishes. Each recipe includes cultural context and sourcing advice for Japanese pantry ingredients.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/oyakodon-chicken-egg-rice-bowl",
+    "monthlyVisitors": "3M+"
+  },
+  {
+    "slug": "china-sichuan-food",
+    "name": "China Sichuan Food",
+    "domain": "chinasichuanfood.com",
+    "description": "Elaine Luo's Chinese cooking blog specializing in Sichuan cuisine and regional Chinese dishes. One of the most authoritative English-language sources for authentic Chinese recipes, spice usage, and technique.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/mapo-tofu",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "indian-healthy-recipes",
+    "name": "Indian Healthy Recipes",
+    "domain": "indianhealthyrecipes.com",
+    "description": "Swasthi Shreekanth's comprehensive guide to South Indian cooking, including authentic curries, rice dishes, and snacks. One of the most reliable English-language sources for Telugu and Karnataka home cooking.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/chicken-biryani-recipe",
+    "monthlyVisitors": "3M+"
+  },
+  {
+    "slug": "my-korean-kitchen",
+    "name": "My Korean Kitchen",
+    "domain": "mykoreankitchen.com",
+    "description": "Sue Pressey's Korean cooking blog with a focus on making authentic Korean dishes accessible to international audiences. Known for detailed technique guides, bibimbap variations, and Korean BBQ marinades.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/korean-bbq-beef-bulgogi",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "mexican-please",
+    "name": "Mexican Please",
+    "domain": "mexicanplease.com",
+    "description": "Patrick's Mexican cooking blog dedicated to authentic regional Mexican cuisine beyond tacos and burritos. Excellent for mole recipes, regional salsas, traditional tamales, and lesser-known street food dishes.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/chicken-mole-verde",
+    "monthlyVisitors": "500K+"
+  },
+  {
+    "slug": "ottolenghi",
+    "name": "Ottolenghi",
+    "domain": "ottolenghi.co.uk",
+    "description": "Yotam Ottolenghi's official recipe site featuring his signature Middle Eastern and Mediterranean cooking style — bold spices, abundant herbs, and vegetable-forward dishes that redefined modern food culture.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/slow-cooked-chicken-with-a-crisp-corn-crust",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "nigella-lawson",
+    "name": "Nigella Lawson",
+    "domain": "nigella.com",
+    "description": "British food writer Nigella Lawson's official recipe site, known for sensuous, indulgent recipes and her famous philosophy that cooking should be pleasurable rather than perfectionistic.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/chocolate-flourless-brownies",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "delia-online",
+    "name": "Delia Online",
+    "domain": "deliaonline.com",
+    "description": "Delia Smith's comprehensive cooking school and recipe archive, the foundational resource for a generation of British home cooks. Known for methodical, foolproof instructions and classic British cooking techniques.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/cakes/classic-victoria-sponge-1"
+  },
+  {
+    "slug": "great-british-chefs",
+    "name": "Great British Chefs",
+    "domain": "greatbritishchefs.com",
+    "description": "A premium UK recipe platform showcasing professional techniques from Britain's top restaurant chefs made accessible for ambitious home cooks. Features multi-component dishes, fine dining plating, and premium ingredient guides.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/pan-fried-sea-bass-recipe",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "vegan-richa",
+    "name": "Vegan Richa",
+    "domain": "veganricha.com",
+    "description": "Richa Hingle's plant-based Indian cooking blog spanning vegan curries, dals, and globally-inspired dishes. A trusted source for egg-free baking and oil-free cooking rooted in South Asian flavors.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/vegan-butter-chicken-makhani",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "oh-my-veggies",
+    "name": "Oh My Veggies",
+    "domain": "ohmyveggies.com",
+    "description": "A vegetarian recipe blog focused on making vegetables the centerpiece of every meal through bold flavors and creative preparation. Particularly strong for meatless Monday recipes, vegetarian meal prep, and veggie-heavy pasta dishes.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/roasted-vegetable-frittata"
+  },
+  {
+    "slug": "forks-over-knives",
+    "name": "Forks Over Knives",
+    "domain": "forksoverknives.com",
+    "description": "The recipe hub of the whole-food, plant-based movement, based on the landmark documentary. All recipes are entirely oil-free, whole-food, and plant-based, with a strong focus on disease prevention through diet.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/view/black-bean-and-sweet-potato-burritos",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "chocolate-covered-katie",
+    "name": "Chocolate Covered Katie",
+    "domain": "chocolatecoveredkatie.com",
+    "description": "Katie Higgins' dessert-first healthy baking blog known for secretly nutritious versions of indulgent sweets. Famous for single-serve mug cakes, protein-packed cookies, and desserts built around chickpeas and black beans.",
+    "category": "baking",
+    "isBlocked": false,
+    "exampleUrl": "/healthy-black-bean-brownies",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "food-wishes",
+    "name": "Food Wishes (Chef John)",
+    "domain": "foodwishes.blogspot.com",
+    "description": "Chef John Mitzewich's prolific video recipe blog and YouTube channel covering nearly every technique in classical and contemporary cooking. Famous for his lilting, question-at-the-end narration style and reliable restaurant recreations.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/2020/01/beef-bourguignon.html",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "americas-test-kitchen",
+    "name": "America's Test Kitchen",
+    "domain": "americastestkitchen.com",
+    "description": "The recipe archive of America's most scientific culinary institution, where every recipe is tested dozens of times in a professional kitchen. The gold standard for home cooks who want to understand not just what, but why.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/13565-perfect-pan-pizza",
+    "monthlyVisitors": "5M+"
+  },
+  {
+    "slug": "cooks-illustrated",
+    "name": "Cook's Illustrated",
+    "domain": "cooksillustrated.com",
+    "description": "The magazine and website from the same team behind America's Test Kitchen, featuring rigorously tested recipes with detailed 'what went wrong' failure analysis. The most analytical approach to recipe development in the industry.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/perfect-chocolate-chip-cookies",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "martha-stewart",
+    "name": "Martha Stewart",
+    "domain": "marthastewart.com",
+    "description": "The comprehensive recipe and entertaining archive from the original domestic arts authority. Spans decades of professionally tested recipes with Martha's signature emphasis on technique, quality ingredients, and elegant presentation.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/326482/classic-roast-chicken",
+    "monthlyVisitors": "10M+"
+  },
+  {
+    "slug": "barefoot-contessa",
+    "name": "Barefoot Contessa",
+    "domain": "barefootcontessa.com",
+    "description": "Ina Garten's official recipe archive featuring her signature Hamptons-inspired cooking philosophy: use the best ingredients, keep techniques simple, and make food that brings people together.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/chicken-piccata",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "giada-de-laurentiis",
+    "name": "Giadzy",
+    "domain": "giadzy.com",
+    "description": "Giada De Laurentiis' Italian-American cooking site featuring sun-drenched Mediterranean recipes rooted in her Neapolitan family heritage. Known for fresh pasta, bright citrus-herb sauces, and elegant Italian entertaining.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/pasta-bolognese"
+  },
+  {
+    "slug": "rachael-ray",
+    "name": "Rachael Ray",
+    "domain": "rachaelray.com",
+    "description": "Rachael Ray's 30-minute meal philosophy made digital, with hundreds of quick weeknight dinners built on bold flavor shortcuts. Known for coining 'EVOO' and popularizing the concept of fast, affordable home cooking.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipe/quick-chicken-piccata",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "gordon-ramsay",
+    "name": "Gordon Ramsay Recipes",
+    "domain": "gordonramsay.com",
+    "description": "Gordon Ramsay's official recipe site featuring restaurant-quality techniques broken down for ambitious home cooks. Emphasizes proper knife skills, classic French sauce work, and Michelin-caliber flavor building.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/beef-wellington",
+    "monthlyVisitors": "3M+"
+  },
+  {
+    "slug": "david-lebovitz",
+    "name": "David Lebovitz",
+    "domain": "davidlebovitz.com",
+    "description": "Former Chez Panisse pastry chef David Lebovitz's Parisian food blog, a beloved mix of French pastry recipes, travel essays, and Parisian food culture. The definitive English-language resource for French desserts and ice cream.",
+    "category": "baking",
+    "isBlocked": false,
+    "exampleUrl": "/salted-butter-caramel-ice-cream",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "dorie-greenspan",
+    "name": "Dorie Greenspan",
+    "domain": "doriegreenspan.com",
+    "description": "James Beard Award-winning baker and author Dorie Greenspan's recipe site, known for approachable French pastry and American baking that honors Julia Child's legacy while remaining accessible to home bakers.",
+    "category": "baking",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/world-peace-cookies"
+  },
+  {
+    "slug": "molly-yeh",
+    "name": "My Name is Yeh",
+    "domain": "mynameisyeh.com",
+    "description": "Molly Yeh's whimsical cooking blog blending her Chinese-American heritage with her life on a North Dakota farm. Known for inventive fusion baking, matcha everything, and the uniquely personal cooking voice behind her Food Network show.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/birthday-cake-with-funfetti-frosting"
+  },
+  {
+    "slug": "mark-bittman",
+    "name": "Mark Bittman",
+    "domain": "markbittman.com",
+    "description": "Minimalist cooking pioneer and New York Times columnist Mark Bittman's recipe archive, emphasizing the 'how to cook everything' philosophy of flexible, technique-based recipes with minimal fuss.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/easy-pasta-carbonara"
+  },
+  {
+    "slug": "nigel-slater",
+    "name": "Nigel Slater",
+    "domain": "nigelslater.com",
+    "description": "Celebrated British food writer Nigel Slater's evocative recipe collection, known for prose as rich as the cooking. Specializes in seasonal, ingredient-led British cooking with a unique emphasis on texture and sensory experience.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/autumn-vegetable-soup"
+  },
+  {
+    "slug": "rick-stein",
+    "name": "Rick Stein",
+    "domain": "rickstein.com",
+    "description": "British seafood authority and restaurateur Rick Stein's recipe site, featuring globally-inspired fish and shellfish recipes from his decades of BBC travel cooking shows spanning Southeast Asia, India, and the Mediterranean.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/grilled-sea-bass-with-romesco"
+  },
+  {
+    "slug": "hetty-mckinnon",
+    "name": "Hetty McKinnon",
+    "domain": "hettymckinnon.com",
+    "description": "Australian food writer Hetty McKinnon's vegetable-forward recipe site rooted in her Chinese-Australian heritage. Known for nourishing grain salads, creative tofu preparations, and community-focused cooking philosophy.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/spiced-cauliflower-and-lentil-salad"
+  },
+  {
+    "slug": "meera-sodha",
+    "name": "Meera Sodha",
+    "domain": "meerasodha.com",
+    "description": "British-Indian food writer Meera Sodha's recipe site, spanning her grandmother's Gujarati recipes to her plant-based East cookbook. Known for coconut curries, street food snacks, and making South Asian cooking genuinely accessible.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/paneer-tikka-masala"
+  },
+  {
+    "slug": "hot-thai-kitchen",
+    "name": "Hot Thai Kitchen",
+    "domain": "hot-thai-kitchen.com",
+    "description": "Chef Pailin Chongchitnant's authoritative Thai cooking blog and YouTube channel featuring authentic regional Thai recipes from a Bangkok-born culinary school graduate. The most reliable English source for Thai street food and curries.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/pad-thai-recipe",
+    "monthlyVisitors": "500K+"
+  },
+  {
+    "slug": "andrea-nguyen",
+    "name": "Viet World Kitchen",
+    "domain": "vietworldkitchen.com",
+    "description": "Vietnamese cooking authority Andrea Nguyen's recipe blog and the companion to her James Beard Award-winning cookbooks. The definitive English-language resource for pho, banh mi, and authentic Vietnamese home cooking.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/pho-ga-vietnamese-chicken-noodle-soup",
+    "monthlyVisitors": "500K+"
+  },
+  {
+    "slug": "korean-bapsang",
+    "name": "Korean Bapsang",
+    "domain": "koreanbapsang.com",
+    "description": "Hyosun Ro's traditional Korean cooking blog covering authentic home-style recipes passed down through generations. A trusted companion to Maangchi for doenjang jjigae, japchae, and regional Korean banchan.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/doenjang-jjigae-korean-soybean-paste-stew",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "rasa-malaysia",
+    "name": "Rasa Malaysia",
+    "domain": "rasamalaysia.com",
+    "description": "Bee Yinn Low's Malaysian cooking blog covering authentic Southeast Asian recipes with a focus on Malaysian, Chinese, and Nyonya cuisine. An invaluable resource for rendang, laksa, and char kway teow at home.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/beef-rendang",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "el-mundo-eats",
+    "name": "El Mundo Eats",
+    "domain": "elmundoeats.com",
+    "description": "Donya and Tim's globally-inspired recipe blog mixing Malaysian, Spanish, and international home cooking. Known for approachable fusion recipes, detailed spice guides, and beautiful photography of Southeast Asian dishes.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/chicken-satay-with-peanut-sauce"
+  },
+  {
+    "slug": "saveur",
+    "name": "Saveur",
+    "domain": "saveur.com",
+    "description": "The acclaimed food travel magazine's recipe archive, featuring deeply researched, culturally authentic dishes from around the world. Known for long-form recipe essays with historical context and ingredients sourced from the original regions.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/roast-chicken-with-preserved-lemon",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "alton-brown",
+    "name": "Alton Brown",
+    "domain": "altonbrown.com",
+    "description": "Good Eats host Alton Brown's official recipe archive, where food science and kitchen equipment obsession meet highly reliable recipes. Famous for his multi-use tool philosophy and the most scientifically rigorous turkey recipes on the internet.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/good-eats-roast-turkey",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "bobby-flay",
+    "name": "Bobby Flay",
+    "domain": "bobbyflay.com",
+    "description": "Food Network legend Bobby Flay's official recipe site, known for bold Southwestern flavors, grilling mastery, and his signature relishes, sauces, and compound butters. The go-to for burger bars and summer cookout menus.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/perfect-burger"
+  },
+  {
+    "slug": "tyler-florence",
+    "name": "Tyler Florence",
+    "domain": "tylerflorence.com",
+    "description": "Food Network chef Tyler Florence's recipe site, known for his 'ultimate' recipe approach — building signature versions of classics through careful technique and quality ingredients.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/the-ultimate-beef-stew"
+  },
+  {
+    "slug": "cravings-by-chrissy",
+    "name": "Cravings by Chrissy Teigen",
+    "domain": "cravingsbychrissyteigen.com",
+    "description": "Model and cookbook author Chrissy Teigen's recipe site, known for Thai-American comfort food, family-style dinner spreads, and the famously addictive banana bread that broke the internet during the pandemic.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/the-most-famous-banana-bread",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "yotam-ottolenghi-recipes",
+    "name": "Ottolenghi Recipes",
+    "domain": "ottolenghi.co.uk",
+    "description": "Yotam Ottolenghi's full recipe catalog from his restaurant group and New York Times column, featuring complex spice profiles, unexpected ingredient combinations, and the vegetables-as-luxury philosophy of modern Israeli cooking.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/roasted-eggplant-with-tahini-and-pomegranate"
+  },
+  {
+    "slug": "brasil-a-mesa",
+    "name": "Brasil à Mesa",
+    "domain": "brasilmesa.com.br",
+    "description": "A comprehensive Brazilian recipe site covering regional comfort food from all 26 states, including authentic feijoada, moqueca, and pão de queijo recipes. A gateway to the full diversity of Brazilian home cooking.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/receitas/feijoada-completa"
+  },
+  {
+    "slug": "ina-garten",
+    "name": "Ina Garten — Barefoot Contessa",
+    "domain": "barefootcontessa.com",
+    "description": "Former White House budget analyst turned Hamptons food store owner Ina Garten's recipe collection, rooted in the principle that the best entertaining food is simple, generous, and made with excellent ingredients.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/ina-gartens-roast-chicken"
+  },
+  {
+    "slug": "americas-test-kitchen-tv",
+    "name": "ATK TV Recipes",
+    "domain": "americastestkitchen.com",
+    "description": "The television companion to the America's Test Kitchen brand, featuring the recipes from every episode of the long-running PBS cooking show with full technique breakdowns and equipment recommendations.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/ultimate-beef-stew"
+  },
+  {
+    "slug": "seriouseats-kenji",
+    "name": "J. Kenji López-Alt at Serious Eats",
+    "domain": "seriouseats.com",
+    "description": "The collected works of J. Kenji López-Alt — the most influential food scientist-turned-recipe writer of the internet era. His Food Lab columns transformed home cooking through applied food science and thousands of side-by-side tests.",
+    "category": "niche",
+    "isBlocked": true,
+    "blockedReason": "PerimeterX bot protection blocks automated extraction",
+    "exampleUrl": "/the-food-lab-the-best-slow-cooked-bolognese-sauce"
+  },
+  {
+    "slug": "ree-drummond",
+    "name": "The Pioneer Woman Cooks",
+    "domain": "thepioneerwoman.com",
+    "description": "Ree Drummond's comfort food blog that became a Food Network empire, known for ranch-sized portions, indulgent crowd-pleasers, and the deeply American spirit of feeding large gatherings generously.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/food-cooking/recipes/a11688/beef-stew"
+  },
+  {
+    "slug": "yummly",
+    "name": "Yummly",
+    "domain": "yummly.com",
+    "description": "An AI-powered recipe aggregator and search engine that indexes millions of recipes from across the web with smart filtering by diet, allergy, nutrition, and ingredients on hand.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipe/Chocolate-Chip-Cookies-2599321",
+    "monthlyVisitors": "10M+"
+  },
+  {
+    "slug": "food52",
+    "name": "Food52",
+    "domain": "food52.com",
+    "description": "Amanda Hesser and Merrill Stubbs' community-driven recipe site combining a curated recipe archive with a design-forward kitchen shop. Known for deeply flavored, thoughtful recipes and its engaged community of serious home cooks.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/chocolate-chip-cookies",
+    "monthlyVisitors": "5M+"
+  },
+  {
+    "slug": "serious-eats-drinks",
+    "name": "Serious Eats (Drinks)",
+    "domain": "seriouseats.com",
+    "description": "The cocktail and drinks arm of Serious Eats, featuring rigorous recipes for classic cocktails, amaro deep-dives, and thoroughly tested mocktails using the same science-first approach as their food content.",
+    "category": "niche",
+    "isBlocked": true,
+    "blockedReason": "PerimeterX bot protection blocks automated extraction",
+    "exampleUrl": "/drinks/how-to-make-a-proper-negroni"
+  },
+  {
+    "slug": "taste",
+    "name": "Taste.com.au",
+    "domain": "taste.com.au",
+    "description": "Australia's largest recipe site with 70,000+ tested recipes, run by News Corp Australia. Particularly strong for Australian barbecue culture, Anzac biscuits, lamingtons, and family-friendly dinner solutions.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/slow-cooked-lamb-shanks",
+    "monthlyVisitors": "8M+"
+  },
+  {
+    "slug": "chefsteps",
+    "name": "ChefSteps",
+    "domain": "chefsteps.com",
+    "description": "The sous vide and modernist cooking platform built by former chefs, featuring time-and-temperature guides for precision cooking and elegant restaurant techniques adapted for home kitchens.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/activities/sous-vide-chicken-breast"
+  },
+  {
+    "slug": "101-cookbooks",
+    "name": "101 Cookbooks",
+    "domain": "101cookbooks.com",
+    "description": "Heidi Swanson's vegetarian recipe blog, one of the most influential food blogs ever published, known for whole grain cooking, natural sweeteners, and the philosophy that the best cooking starts with exceptional ingredients.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/super-natural-every-day-chocolate-cake",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "the-kitcheneer",
+    "name": "The Kitcheneer",
+    "domain": "thekitcheneer.com",
+    "description": "Kathryn's food allergy-friendly recipe blog specializing in gluten-free, dairy-free, and nut-free cooking without sacrificing flavor. A reliable resource for allergy-conscious baking and celebratory dishes for dietary-restricted guests.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/gluten-free-chocolate-cake"
+  },
+  {
+    "slug": "simply-nigella",
+    "name": "Simply Nigella",
+    "domain": "nigella.com",
+    "description": "Nigella Lawson's cookbook companion recipe archive, covering the 'how to eat' recipes that made her famous: quick weeknight pastas, comforting midnight snacks, and the specific joy of cooking for yourself without occasion.",
+    "category": "niche",
+    "isBlocked": false,
+    "exampleUrl": "/recipes/pasta-with-marmite"
+  },
+  {
+    "slug": "cookie-monster-cooking",
+    "name": "Cookie + Kate (Vegetarian)",
+    "domain": "cookieandkate.com",
+    "description": "Kathryne Taylor's vegetarian cooking blog named after herself and her dog Cookie, known for beautiful salads, vegetable-packed soups, and grain bowls that convert skeptical meat-eaters.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/roasted-red-pepper-pasta"
+  },
+  {
+    "slug": "palatable-pastime",
+    "name": "Palatable Pastime",
+    "domain": "palatablepastime.com",
+    "description": "Sue Lau's recipe blog documenting world cuisines explored through home cooking, with exceptional depth in regional American Southern cooking, barbecue, and from-scratch preservation projects like canning and pickling.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/southern-fried-chicken"
+  },
+  {
+    "slug": "the-pioneer-woman-food",
+    "name": "Pioneer Woman Food & Friends",
+    "domain": "thepioneerwoman.com",
+    "description": "Ree Drummond's extended food content spanning not just recipes but the full lifestyle of ranching, entertaining, and feeding a multigenerational family with unpretentious, maximally delicious food.",
+    "category": "major",
+    "isBlocked": false,
+    "exampleUrl": "/food-cooking/meals-menus/a35756296/best-casserole-recipes"
+  },
+  {
+    "slug": "jo-cooks",
+    "name": "Jo Cooks",
+    "domain": "jocooks.com",
+    "description": "Joanna Cismaru's Romanian-Canadian food blog known for bold, globally-inspired recipes including Eastern European classics like borscht and sarmale alongside accessible Mediterranean and Asian dishes.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/braised-short-ribs",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "the-cozy-apron",
+    "name": "The Cozy Apron",
+    "domain": "thecozyapron.com",
+    "description": "Ingrid Beer's warmly photographed recipe blog centered on hearty, comforting soups, braises, and baked goods for cold weather. Known for her detailed narrative recipe writing and deeply flavorful slow-cooked dishes.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/chicken-and-dumpling-soup"
+  },
+  {
+    "slug": "sweet-peas-and-saffron",
+    "name": "Sweet Peas and Saffron",
+    "domain": "sweetpeasandsaffron.com",
+    "description": "Denise Bustard's meal prep and lunch-focused recipe blog with a strong emphasis on make-ahead freezer meals, grain bowls, and practical one-pot cooking for busy families.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/best-meal-prep-chicken-and-rice"
+  },
+  {
+    "slug": "foxes-loves-lemons",
+    "name": "Foxes Love Lemons",
+    "domain": "foxeslovelemons.com",
+    "description": "Lori Yates' Michigan-based recipe blog known for crowd-pleasing party food, clever weeknight shortcuts, and her signature citrus-bright approach to dressings, marinades, and sauces.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/best-chicken-piccata"
+  },
+  {
+    "slug": "closet-cooking",
+    "name": "Closet Cooking",
+    "domain": "closetcooking.com",
+    "description": "Kevin Lynch's recipe blog dedicated to cooking in a tiny Toronto apartment kitchen, covering an enormous breadth of cuisines with a particular strength in dips, sandwiches, and flavor-packed one-bowl meals.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/slow-cooker-butter-chicken",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "she-likes-food",
+    "name": "She Likes Food",
+    "domain": "shelikesfood.com",
+    "description": "Lacey Baier's whole-food recipe blog focused on gluten-free, vegetarian, and occasionally vegan cooking with a passion for seasonal produce and grain salads that satisfy as a full meal.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/mediterranean-chickpea-salad"
+  },
+  {
+    "slug": "yellow-bliss-road",
+    "name": "Yellow Bliss Road",
+    "domain": "yellowblissroad.com",
+    "description": "Kristin Maxwell's family-friendly recipe blog covering simple casseroles, Instant Pot meals, and no-fuss weeknight dinners designed to appeal to children while remaining satisfying for adults.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/instant-pot-chicken-and-potatoes",
+    "monthlyVisitors": "2M+"
+  },
+  {
+    "slug": "spoon-fork-bacon",
+    "name": "Spoon Fork Bacon",
+    "domain": "spoonforkbacon.com",
+    "description": "Teri Lyn Fisher and Jenny Park's vibrant Los Angeles food blog known for playful, indulgent brunch recipes, creative cocktails, and party-ready appetizers that photograph beautifully.",
+    "category": "food-blog",
+    "isBlocked": false,
+    "exampleUrl": "/eggs-benedict-recipe",
+    "monthlyVisitors": "1M+"
+  },
+  {
+    "slug": "steamy-kitchen",
+    "name": "Steamy Kitchen",
+    "domain": "steamykitchen.com",
+    "description": "Jaden Hair's Asian home cooking blog and cookbook series focused on authentic yet approachable Asian-American recipes. A trusted source for Chinese takeout recreations, Japanese rice dishes, and Thai curries for home cooks.",
+    "category": "international",
+    "isBlocked": false,
+    "exampleUrl": "/fried-rice-recipe"
+  },
+  {
+    "slug": "feasting-at-home",
+    "name": "Feasting at Home",
+    "domain": "feastingathome.com",
+    "description": "Sylvia Fountaine's chef-trained recipe blog emphasizing bold, globally-inspired flavors with a whole-food, plant-forward philosophy. Known for her exceptional grain bowls, roasted vegetable preparations, and anti-inflammatory recipes.",
+    "category": "healthy",
+    "isBlocked": false,
+    "exampleUrl": "/chicken-shawarma-bowl",
+    "monthlyVisitors": "2M+"
+  }
+]

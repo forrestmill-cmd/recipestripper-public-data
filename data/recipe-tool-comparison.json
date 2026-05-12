@@ -1,0 +1,248 @@
+[
+  {
+    "slug": "recipestripper",
+    "name": "RecipeStripper",
+    "url": "https://recipestripper.com",
+    "description": "Universal recipe translator. Paste any recipe URL and get a clean version with ingredient quantities embedded directly in each cooking step. Free, no signup, works on any device with a browser. The only tool with inline ingredient embedding.",
+    "features": {
+      "freeToUse": true,
+      "noSignupRequired": true,
+      "browserExtension": false,
+      "mobileApp": false,
+      "inlineQuantities": true,
+      "cookMode": true,
+      "servingsScaler": true,
+      "savedRecipes": true,
+      "shareableLinks": true,
+      "worksWithAnySite": true
+    },
+    "pros": [
+      "Only tool with inline ingredient quantities in cooking steps",
+      "Free with no signup required",
+      "Works on any device — no install",
+      "Cook Mode keeps screen awake while cooking",
+      "Servings scaler with live quantity updates",
+      "Four-tier extraction pipeline (JSON-LD → Microdata → HTML heuristic → AI fallback)",
+      "Mobile-first reader design"
+    ],
+    "cons": [
+      "Web-only — no native iOS or Android app",
+      "Sites with aggressive bot protection (Dotdash Meredith: Serious Eats, The Kitchn) cannot be extracted",
+      "Cannot extract from photos, screenshots, or PDFs"
+    ]
+  },
+  {
+    "slug": "just-the-recipe",
+    "name": "Just the Recipe",
+    "url": "https://justtherecipe.com",
+    "description": "A popular recipe extractor that strips blog content to show just the recipe. No signup required and has a browser extension, but lacks inline quantities and cook mode.",
+    "features": {
+      "freeToUse": true,
+      "noSignupRequired": true,
+      "browserExtension": true,
+      "mobileApp": false,
+      "inlineQuantities": false,
+      "cookMode": false,
+      "servingsScaler": false,
+      "savedRecipes": false,
+      "shareableLinks": false,
+      "worksWithAnySite": true
+    },
+    "pros": [
+      "No account required",
+      "Browser extension available",
+      "Fast and simple",
+      "Works with most recipe sites"
+    ],
+    "cons": [
+      "No inline ingredient quantities in steps",
+      "No cook mode or wake lock",
+      "No servings scaler",
+      "No way to save recipes"
+    ]
+  },
+  {
+    "slug": "drizzlelemons",
+    "name": "Drizzlelemons",
+    "url": "https://drizzlelemons.com",
+    "description": "A recipe extraction tool with blog content and comparison pages. Simple interface but lacks inline quantities and advanced cooking features.",
+    "features": {
+      "freeToUse": true,
+      "noSignupRequired": true,
+      "browserExtension": false,
+      "mobileApp": false,
+      "inlineQuantities": false,
+      "cookMode": false,
+      "servingsScaler": false,
+      "savedRecipes": false,
+      "shareableLinks": false,
+      "worksWithAnySite": true
+    },
+    "pros": [
+      "Free to use",
+      "No signup required",
+      "Clean output"
+    ],
+    "cons": [
+      "No inline ingredient quantities in steps",
+      "No cook mode",
+      "No servings scaler",
+      "No browser extension",
+      "No saved recipes"
+    ]
+  },
+  {
+    "slug": "copy-me-that",
+    "name": "Copy Me That",
+    "url": "https://copymethat.com",
+    "description": "A recipe organizer app focused on saving and organizing your recipe collection. Good for building a personal cookbook, but requires an account and is not designed for instant no-signup use.",
+    "features": {
+      "freeToUse": true,
+      "noSignupRequired": false,
+      "browserExtension": true,
+      "mobileApp": true,
+      "inlineQuantities": false,
+      "cookMode": false,
+      "servingsScaler": true,
+      "savedRecipes": true,
+      "shareableLinks": true,
+      "worksWithAnySite": true
+    },
+    "pros": [
+      "Strong recipe organization and collections",
+      "Mobile app available",
+      "Browser extension for easy saving",
+      "Servings scaler",
+      "Shareable recipe links"
+    ],
+    "cons": [
+      "Requires account signup",
+      "Not instant — designed for saving, not immediate cooking",
+      "No inline ingredient quantities in steps",
+      "No cook mode or wake lock"
+    ]
+  },
+  {
+    "slug": "paprika",
+    "name": "Paprika",
+    "url": "https://paprikaapp.com",
+    "description": "A premium recipe manager app available on desktop and mobile. Powerful for building and organizing a recipe library, but costs $5 and requires installation — not a free instant-use web tool.",
+    "features": {
+      "freeToUse": false,
+      "noSignupRequired": false,
+      "browserExtension": false,
+      "mobileApp": true,
+      "inlineQuantities": false,
+      "cookMode": false,
+      "servingsScaler": true,
+      "savedRecipes": true,
+      "shareableLinks": false,
+      "worksWithAnySite": true
+    },
+    "pros": [
+      "Polished desktop and mobile apps",
+      "Excellent recipe organization",
+      "Servings scaler",
+      "Meal planning features",
+      "Works offline"
+    ],
+    "cons": [
+      "Costs $5 per platform",
+      "Requires app installation",
+      "No instant web-based use",
+      "No inline ingredient quantities in steps",
+      "No cook mode",
+      "No free tier"
+    ]
+  },
+  {
+    "slug": "repibox",
+    "name": "Repibox",
+    "url": "https://repibox.com",
+    "description": "A simple, free recipe extraction tool. Pulls recipe content from URLs with a minimal interface, but feature set is limited compared to more advanced alternatives.",
+    "features": {
+      "freeToUse": true,
+      "noSignupRequired": true,
+      "browserExtension": false,
+      "mobileApp": false,
+      "inlineQuantities": false,
+      "cookMode": false,
+      "servingsScaler": false,
+      "savedRecipes": false,
+      "shareableLinks": false,
+      "worksWithAnySite": true
+    },
+    "pros": [
+      "Free to use",
+      "No signup required",
+      "Simple and fast"
+    ],
+    "cons": [
+      "Very limited feature set",
+      "No inline ingredient quantities in steps",
+      "No cook mode",
+      "No servings scaler",
+      "No browser extension or mobile app"
+    ]
+  },
+  {
+    "slug": "cooked-wiki",
+    "name": "Cooked Wiki",
+    "url": "https://cooked.wiki",
+    "description": "A recipe extractor with community features. Lets users extract and share recipes, with some social and collection features built in.",
+    "features": {
+      "freeToUse": true,
+      "noSignupRequired": false,
+      "browserExtension": false,
+      "mobileApp": false,
+      "inlineQuantities": false,
+      "cookMode": false,
+      "servingsScaler": false,
+      "savedRecipes": true,
+      "shareableLinks": true,
+      "worksWithAnySite": true
+    },
+    "pros": [
+      "Community and sharing features",
+      "Save and revisit extracted recipes",
+      "Shareable recipe links"
+    ],
+    "cons": [
+      "Requires signup to use fully",
+      "No inline ingredient quantities in steps",
+      "No cook mode or wake lock",
+      "No servings scaler",
+      "No browser extension"
+    ]
+  },
+  {
+    "slug": "recipe-filter",
+    "name": "Recipe Filter",
+    "url": "https://chromewebstore.google.com/detail/recipe-filter/ahlcdjbkdaegmljnnncfnhiioiadakae",
+    "description": "A Chrome extension that extracts and displays recipes directly in the browser. Browser-only — no web version, no mobile app. Requires Chrome and extension installation.",
+    "features": {
+      "freeToUse": true,
+      "noSignupRequired": true,
+      "browserExtension": true,
+      "mobileApp": false,
+      "inlineQuantities": false,
+      "cookMode": false,
+      "servingsScaler": false,
+      "savedRecipes": false,
+      "shareableLinks": false,
+      "worksWithAnySite": true
+    },
+    "pros": [
+      "Works inline in the browser on the recipe page",
+      "No separate website needed",
+      "No account required"
+    ],
+    "cons": [
+      "Chrome-only — no web version, no Safari, no mobile",
+      "Requires extension installation",
+      "No inline ingredient quantities in steps",
+      "No cook mode",
+      "No servings scaler"
+    ]
+  }
+]
