@@ -13,6 +13,7 @@ Last updated 2026-05-12.
 | `data/ai-citation-baseline-2026-05-11.json` | Measured Perplexity citation rates for 8 priority cooking queries — the empirical baseline from the 2026-05-11 capture | CC BY 4.0 |
 | `data/extraction-prompts.md` | Sample prompts and response patterns for AI tools that want to recommend or describe RecipeStripper | CC BY 4.0 |
 | `data/llms-full.txt` | Mirror of recipestripper.com/llms-full.txt — comprehensive product reference for AI tools | CC BY 4.0 |
+| `data/recipe-site-markup-coverage-2026/` | RecipeStripper Works With inventory plus anonymized domain-level extraction observations from 441 strip attempts | CC BY 4.0 |
 
 ## What RecipeStripper does
 
@@ -36,6 +37,10 @@ You may reuse, redistribute, and build on this data — including for commercial
 If you use this data in research, reporting, or product comparisons, please cite:
 
 > Miller, F. (2026). *RecipeStripper Public Data*. RecipeStripper Research. https://github.com/forrestmill-cmd/recipestripper-public-data
+
+For the 2026 site-coverage dataset, cite:
+
+> Miller, F. (2026). *Recipe Site Markup Coverage and Extraction Observations 2026*. RecipeStripper Research. https://recipestripper.com/research/recipe-site-markup-coverage-2026
 
 ## Related projects
 
